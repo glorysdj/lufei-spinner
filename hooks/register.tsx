@@ -253,6 +253,10 @@ const POEMS = [
   { cn: '事物无穷无尽，因为人的罪数无穷无尽。', whoCn: '卡夫卡《随机札记》', en: '"There are infinite infinite things, because the number of human sins is infinite."', whoEn: 'Kafka' },
   { cn: '你不必离开房间。坐在桌边，倾听。甚至不必倾听，只要等待。甚至不必等待，彻底静止，彻底孤独。世界会自行向你卸下面具，它别无选择，它会狂喜地滚倒在你脚边。', whoCn: '卡夫卡《随机札记》', en: '"You need not leave your room. Remain at your table and listen. Do not even listen, just wait. Do not even wait, be wholly still and alone. The world will offer itself to you to be unmasked; it has no choice; it will roll in ecstasy at your feet."', whoEn: 'Kafka' },
   { cn: '没有目标，道路就是一切。', whoCn: '卡夫卡《八开本笔记》', en: '"There is no goal; the way is everything."', whoEn: 'Kafka' },
+  { cn: '纸上寄出的吻到不了终点，半路上就被幽灵们饮尽。', whoCn: '卡夫卡《致米莲娜情书》', en: '"The kisses given on paper never reach their destination; the ghosts drink them up along the way."', whoEn: 'Kafka' },
+  { cn: '信生来不是为了抵达——它们要经历的，是自己的路途。', whoCn: '卡夫卡《致米莲娜情书》', en: '"Letters are not meant to arrive; they are meant to experience their own way."', whoEn: 'Kafka' },
+  { cn: '我通向你的路，全是一个个障碍。', whoCn: '卡夫卡《致米莲娜情书》', en: '"My way to you consists of nothing but obstacles."', whoEn: 'Kafka' },
+  { cn: '你是那把刀，我用它在自己的心里翻搅。', whoCn: '卡夫卡《致米莲娜情书》', en: '"You are the knife with which I stir in my own heart."', whoEn: 'Kafka' },
 ] as const
 
 const phase = atom({ plugin: 'lufei-spinner', key: 'phase' } as const, 0, {
