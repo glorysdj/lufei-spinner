@@ -8,12 +8,12 @@
 
 Claude Code 插件：Claude 干活（回合进行中）时——
 
-- 提示区上方**每 5 秒轮播一行外国名家诗句**，中英双语，内置 240 首；
+- 提示区上方**每 5 秒轮播一行外国名家诗句**，中英双语，内置 245 首；
 - 动画行后缀随时间盈亏循环**月相**：🌑 🌒 🌓 🌔 🌕 🌔 🌓 🌒，一轮 16 秒，不倒跳。
 
 回合结束自动消失，不挡路。
 
-> A Claude Code plugin: while a turn is working, the area above the prompt cycles one line of a famous poem (Chinese + English, 240 world poems built in) every 5 seconds, and the spinner's suffix traces the phases of the moon.
+> A Claude Code plugin: while a turn is working, the area above the prompt cycles one line of a famous poem (Chinese + English, 245 world poems built in) every 5 seconds, and the spinner's suffix traces the phases of the moon.
 
 ## 安装 / Install
 
@@ -35,7 +35,7 @@ claude plugin install lufei-spinner --marketplace glorysdj/lufei-spinner
 
 ## 行为细节
 
-- **诗句**：每回合从 240 首里随机取起点，之后按顺序每 5 秒换一首；重载/重启后起点重新随机，不会每轮从同一首开始。
+- **诗句**：每回合从 245 首里随机取起点，之后按顺序每 5 秒换一首；重载/重启后起点重新随机，不会每轮从同一首开始。
 - **月相**：spinner 行的默认后缀 `…` 被改写为 `… 🌑` 形式，时间 / token 计数不受影响。
 - 只在回合工作时出现；有其他提示带（survey）时让路。
 

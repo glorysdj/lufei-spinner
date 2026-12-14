@@ -248,6 +248,11 @@ const POEMS = [
   { cn: '记住，你是大地的皮肤。', whoCn: '乔伊·哈乔《记住》', en: '"Remember the earth whose skin you are."', whoEn: 'Joy Harjo' },
   { cn: '把她的脸盖起来吧；我的眼发花了；她死时还年轻。', whoCn: '韦伯斯特《马尔菲公爵夫人》', en: '"Cover her face; mine eyes dazzle; she died young."', whoEn: 'John Webster' },
   { cn: '我也讨厌诗：但有比这一切玩物更重要的东西。', whoCn: '玛丽安·摩尔《诗》', en: '"I, too, dislike it: there are things that are important beyond all this fiddle."', whoEn: 'Marianne Moore' },
+  { cn: '一个笼子出门去寻找一只鸟。', whoCn: '卡夫卡《随机札记》', en: '"A cage went in search of a bird."', whoEn: 'Kafka' },
+  { cn: '你在盼望一条正确的线吗？无数恩宠之点落在曲线之外。', whoCn: '卡夫卡《随机札记》', en: '"Do you hope for a correct line? Infinite points of grace lie outside the curve."', whoEn: 'Kafka' },
+  { cn: '事物无穷无尽，因为人的罪数无穷无尽。', whoCn: '卡夫卡《随机札记》', en: '"There are infinite infinite things, because the number of human sins is infinite."', whoEn: 'Kafka' },
+  { cn: '你不必离开房间。坐在桌边，倾听。甚至不必倾听，只要等待。甚至不必等待，彻底静止，彻底孤独。世界会自行向你卸下面具，它别无选择，它会狂喜地滚倒在你脚边。', whoCn: '卡夫卡《随机札记》', en: '"You need not leave your room. Remain at your table and listen. Do not even listen, just wait. Do not even wait, be wholly still and alone. The world will offer itself to you to be unmasked; it has no choice; it will roll in ecstasy at your feet."', whoEn: 'Kafka' },
+  { cn: '没有目标，道路就是一切。', whoCn: '卡夫卡《八开本笔记》', en: '"There is no goal; the way is everything."', whoEn: 'Kafka' },
 ] as const
 
 const phase = atom({ plugin: 'lufei-spinner', key: 'phase' } as const, 0, {
