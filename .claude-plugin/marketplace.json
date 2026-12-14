@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lufei-spinner",
+  "description": "鹿菲诗句 spinner：回合中提示区每 5 秒轮播一行名家诗句（中英双语），动画行后缀随时间盈亏循环月相",
+  "owner": {
+    "name": "glorysdj"
+  },
+  "plugins": [
+    {
+      "name": "lufei-spinner",
+      "source": "./",
+      "description": "回合中：提示区每 5 秒轮播一行名家诗句（中英双语）；动画行后缀随时间盈亏循环月相"
+    }
+  ]
+}

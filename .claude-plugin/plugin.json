@@ -1,0 +1,9 @@
+{
+  "name": "lufei-spinner",
+  "version": "0.1.0",
+  "description": "回合中：提示区每 5 秒轮播一行名家诗句（中英双语）；动画行后缀随时间盈亏循环月相",
+  "author": {
+    "name": "glorysdj"
+  },
+  "types": "./types/index.d.ts"
+}
